@@ -10,7 +10,7 @@ Picture of the door sensor:
 ![Man door sensor wired](http://i.imgur.com/9BKewU2.jpg)
 
 ### Door Commands  
-Pin #7 - Wired to close the Garage Door opener contacts for 500ms
+Pin #4 - Wired to close the Garage Door opener contacts for 500ms
 
 ## SumpPi
 
