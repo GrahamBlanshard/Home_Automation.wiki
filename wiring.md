@@ -3,8 +3,8 @@ Basic wiring details for my home automation setup. All Raspberry Pi Pin numbers 
 ## GaragePi
 
 ### Door Status Readers  
-Pin #24 - The man-door sensor  
-Pin #25 - The garage-door sensor
+Pin #25 - The man-door sensor  
+Pin #24 - The garage-door sensor
 
 Picture of the door sensor:  
 ![Man door sensor wired](http://i.imgur.com/9BKewU2.jpg)
